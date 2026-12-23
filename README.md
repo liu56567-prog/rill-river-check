@@ -12,7 +12,7 @@ Use Node 22+ and npm. Tested on Windows with Node 24.13.0. After the install, al
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
-npm test
+node --test test.mjs review.test.mjs
 node check.mjs drainage boards/run.txt
 node check.mjs scenery boards/eddy.txt
 node check.mjs drainage boards/eddy.txt
@@ -26,6 +26,19 @@ The last command **should exit 1**. It identifies the loop at `r2c1 → r2c2 →
 | [Run](boards/run.txt) | Pass | Pass | 6 of 6 tiles |
 
 Compare the last two runs. The board digest stays fixed, while the verified rule changes. Compare the two drainage runs. The receipt stays fixed, while the route changes. **A receipt verifies retrieval.** The board itself never enters the query. The local traversal decides whether it passes.
+
+## Compare a batch before shipping
+
+[Download the standalone sample report](https://raw.githubusercontent.com/liu56567-prog/rill-river-check/main/sample.html) and open the saved HTML in a browser. The report works offline without scripts. Expand a card for exact coordinates and the board digest. The numbered cards follow argument order, even if two paths share a filename.
+
+```sh
+node review.mjs scenery boards/eddy.txt boards/run.txt boards/islands.txt
+node review.mjs --html drainage boards/eddy.txt boards/run.txt boards/islands.txt > review.html
+```
+
+The first command prints JSON for a build step. The second writes a printable map sheet and **exits 1 by design**. Run passes both briefs. Eddy and [Islands](boards/islands.txt) pass as scenery but fail drainage. Islands has two separate loops and only 5 of its 13 wet tiles are playable. The `changed` count compares the two rules on the same boards, independent of which mode controls the exit code.
+
+Both receipts are verified once per batch before reading any board. A failed replay aborts with exit 2 and no report. Invalid boards are recorded alongside valid ones, with exit 2 taking precedence over a failed gate (1) and a clean run (0). Share reports only when filenames and map layouts are public. The diagrams omit dry margins and use a text-only route list above 400 wet tiles. The report is a snapshot. Re-run the command against trusted files to verify it.
 
 ## Use your own level
 
