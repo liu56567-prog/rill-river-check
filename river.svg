@@ -1,0 +1,47 @@
+<svg width="1080" height="438" viewBox="0 0 1080 438" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eddy has a two-tile route and a separate four-tile loop. Run visits all six tiles.">
+<rect width="1080" height="438" rx="24" fill="#103838"/>
+<g font-family="Arial, sans-serif" fill="#fffae8">
+<text x="42" y="64" font-size="46" font-weight="bold">Rill</text>
+<text x="142" y="60" font-size="23" fill="#a6dace">Can a kayak reach every tile?</text>
+<path stroke="#48706b" d="M42 94H1038 M532 126V387"/>
+<g transform="translate(42,131)">
+<rect fill="#f8f5dc" x="0" y="0" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="0" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="0" y="86" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="86" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="0" y="172" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="172" width="82" height="82" rx="10"/>
+<g stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#058783" d="M41 41H127"/>
+<rect x="41" y="127" width="86" height="86" rx="28" stroke="#c35335"/>
+</g>
+<g fill="none" stroke="#fffde9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M81 35l7 6-7 6 M81 121l7 6-7 6 M121 166l6 7 6-7 M87 207l-7 6 7 6 M35 173l6-7 6 7"/>
+</g><circle cx="41" cy="41" r="13" stroke="#073b40" fill="#f8f5dc" stroke-width="6"/>
+<rect x="114" y="28" rx="2" width="26" height="26" fill="#073b40"/><rect x="121" y="35" width="12" height="12" fill="#fbca54"/></g><g transform="translate(574,131)">
+<rect fill="#f8f5dc" x="0" y="0" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="0" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="0" y="86" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="86" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="0" y="172" width="82" height="82" rx="10"/>
+<rect fill="#f8f5dc" x="86" y="172" width="82" height="82" rx="10"/>
+<g stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#058783" d="M41 41V184 Q41 213 70 213 H98 Q127 213 127 184V41"/>
+
+</g>
+<g fill="none" stroke="#fffde9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 84l6 7 6-7 M35 151l6 7 6-7 M81 207l7 6-7 6 M121 151l6-7 6 7 M121 84l6-7 6 7"/>
+</g><circle cx="41" cy="41" r="13" stroke="#073b40" fill="#f8f5dc" stroke-width="6"/>
+<rect x="114" y="28" rx="2" width="26" height="26" fill="#073b40"/><rect x="121" y="35" width="12" height="12" fill="#fbca54"/></g>
+<g transform="translate(238,0)">
+<text y="166" fill="#a6dace" font-size="17" letter-spacing="2">01   EDDY</text>
+<text y="220" font-size="35" font-weight="bold">2 of 6 tiles</text>
+<text y="251" font-size="20">Four tiles in a loop</text>
+<rect y="288" width="228" height="37" rx="8" fill="#ffbd90"/><text x="13" y="313" font-size="18" font-weight="bold" fill="#103838">Drainage  /  FAIL</text>
+<text x="13" y="358" font-size="18" font-weight="bold" fill="#a6dace">Scenery   /  PASS</text></g><g transform="translate(770,0)">
+<text y="166" fill="#a6dace" font-size="17" letter-spacing="2">02   RUN</text>
+<text y="220" font-size="35" font-weight="bold">6 of 6 tiles</text>
+<text y="251" font-size="20">One continuous river</text>
+<rect y="288" width="228" height="37" rx="8" fill="#a6dace"/><text x="13" y="313" font-size="18" font-weight="bold" fill="#103838">Drainage  /  PASS</text>
+<text x="13" y="358" font-size="18" font-weight="bold" fill="#a6dace">Scenery   /  PASS</text></g>
+</g></svg>

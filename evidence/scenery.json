@@ -1,0 +1,100 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "28f09b5e10a04b13e8008a3b0148e8d2f72e7f3bd82695ff71ed8ce902ef8aae",
+    "stateRoot": "sha256-d027e3516c416075d03ee517a6a105e7ce1daf8cbc0660e1d4835bd10265b125"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_d23e35f5c925483f800baac4",
+    "createdAt": "2026-12-23T15:03:51.529Z",
+    "imageId": "skills",
+    "byteSha256": "28f09b5e10a04b13e8008a3b0148e8d2f72e7f3bd82695ff71ed8ce902ef8aae",
+    "stateRoot": "sha256-d027e3516c416075d03ee517a6a105e7ce1daf8cbc0660e1d4835bd10265b125",
+    "query": "stillwater scenery",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 4,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-d027e3516c416075d03ee517a6a105e7ce1daf8cbc0660e1d4835bd10265b125",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "stillwater",
+              "phrase": false
+            },
+            {
+              "text": "scenery",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-57723ac9913cf162caa9b0b49d90b71f0f67beefe9ccf04c09cf85d793b8cedd",
+      "hits": [
+        {
+          "objectId": "sha256-11a4aa2cb0634fe03cf3ccae77d6a184f62900e6582b24ad14a63eae40549d35",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-d2fa27f91aa2ca2de7f5e04b5b0c6c7b27de154b6386ea30c04ed94f7a76c324"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-d027e3516c416075d03ee517a6a105e7ce1daf8cbc0660e1d4835bd10265b125",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-57723ac9913cf162caa9b0b49d90b71f0f67beefe9ccf04c09cf85d793b8cedd",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-11a4aa2cb0634fe03cf3ccae77d6a184f62900e6582b24ad14a63eae40549d35",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-6525e573d3ff5b4f1050aaa37ee49a1265e52aa0eaa82a0df4992dd0f9f0c67c"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-11a4aa2cb0634fe03cf3ccae77d6a184f62900e6582b24ad14a63eae40549d35",
+        "start": 0,
+        "end": 726
+      }
+    ]
+  }
+}
